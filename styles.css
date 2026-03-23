@@ -3,6 +3,8 @@ body{
     background-color: #ffffff;
     padding: 20px;
 }
+
+
 .container{
     max-width: 950px;
     margin: 0 auto;
@@ -11,12 +13,14 @@ body{
     border-radius: 50px;
     box-shadow: 0 0 10px rgba(2, 2, 2, 0.1);
 }
-h1,
-h2,
+
+
+
 h3{
     font-family: 'Playfair Display', serif;
     line-height: 1.9;
 }
+
 
 h1{
     text-align: center;
@@ -24,54 +28,53 @@ h1{
     text-transform: uppercase;
 }
 
+
 h2{
     margin-top: 10px;
+    text-decoration: underline;
 }
 
 
 p{
-    text-indent: 22px;
-    font-family: 'Roboto', Arial, sans-serif;
     font-size: 18px;
-    font-weight: normal;
-    font-size: 20px;
+    text-indent: 18px;
     line-height: 1.7;
 }
 
-span{
-    background-color: rgb(255, 255, 255);
-}
-a{
-    color: #1c08d3;
+
+
+a {
     text-decoration: none;
+    color: #1272f0;
 }
+
 
 
 a:hover{
-    color: red;
+    color: rgb(255, 251, 0);
 }
 
 
 blockquote{
     background: #fcfcfc;
     padding: 12px 22px;
-    border-left: 5px solid #0077cc;
+    border-left: 5px solid #007fda;
     margin: 21px 0;
     font-family: 'Montserrat';
-    font-family: 'Montserrat', Arial, sans-serif;
-    font-style: italic;
-    font-size: 17px;
-    font-weight: 210;
+    font-size: 19px;
+    line-height: 1.5;
+    word-spacing: 13px;
+}
 
 ul{
     padding-left: 19px;
     line-height: 1.9;
-    font-size: 17px;
+
 }
 
 
 pre{
-    background: #2c2c2c;
+    background: #181818d2;
     padding: 12px;
     border-radius: 7px;
     overflow-x: auto;
@@ -81,21 +84,21 @@ pre{
 
 
 .highlight{
-    background-color: rgb(207, 0, 0);
+    background-color: rgb(255, 251, 0);
 }
 
 
-.through{
+.zach{
     text-decoration: line-through;
 }
 
 
-.transform{
+.ver{
     text-transform: uppercase;
 }
 
 
-.spacing{
+.rast{
     letter-spacing: 6px;
 }
 
